@@ -5,3 +5,40 @@
 <p align="center">
   <img src="https://github.com/LinuxEducation/tesTk/blob/main/images/tesTk_layers_small.png" width='40%'>
 </p>
+
+```example 1```
+```py
+from tkmodule import App
+from src.widget_composition import WidgetComposition
+
+class MyOwnWidget(WidgetComposition):
+    pass
+
+app = App()
+widget = MyWidget(app)
+widget.draw_widget()
+widget.pack(expand=True)
+app.mainloop()
+```
+```example 2```
+```py
+from tkmodule import App
+from src.widget_composition import WidgetComposition
+
+class MyOwnWidget(WidgetComposition):
+    widgetName = 'My Own Widget'
+
+    def __init__(self, container, **kw):
+        super().__init__(container, **kw)
+        self.draw_widget()
+
+    def draw_widget(self) -> None:
+        print(MyOwnWidget.widgetName, 'is draw!')
+        super().draw_widget()
+
+
+app = App()
+MyOwnWidget(app).pack()
+app.mainloop()
+
+```
