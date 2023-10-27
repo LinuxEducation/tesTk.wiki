@@ -15,9 +15,9 @@ class MyOwnWidget(WidgetComposition):
     pass
 
 app = App()
-widget = MyWidget(app)
+widget = MyOwnWidget(app)
 widget.draw_widget()
-widget.pack(expand=True)
+widget.pack()
 app.mainloop()
 ```
 ```example 2```
