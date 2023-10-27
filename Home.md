@@ -35,10 +35,11 @@ class MyOwnWidget(WidgetComposition):
     def draw_widget(self) -> None:
         print(MyOwnWidget.widgetName, 'is draw!')
         super().draw_widget()
+        super().insert_text()
 
 
 app = App()
-MyOwnWidget(app).pack()
+MyOwnWidget(app, text='tesTk').pack()
 app.mainloop()
 
 ```
