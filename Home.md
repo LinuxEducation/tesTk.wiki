@@ -6,23 +6,12 @@
   <img src="https://github.com/LinuxEducation/tesTk/blob/main/images/tesTk_layers_small.png" width='40%'>
 </p>
 
-```example 1```
+>The tesTk widgets are based on a WidgetShape or WidgetComposition object. The composition consists of multiple layers: Canvas, Shape and a Tkinter Frame object.
+
+```class WidgetComposition```
 ```py
 from tkmodule import App
-from src.widget_composition import WidgetComposition
-
-class MyOwnWidget(WidgetComposition):
-    pass
-
-app = App()
-widget = MyOwnWidget(app)
-widget.draw_widget()
-widget.pack()
-app.mainloop()
-```
-```example 2```
-```py
-from tkmodule import App
+from tkinter import Button
 from src.widget_composition import WidgetComposition
 
 class MyOwnWidget(WidgetComposition):
@@ -31,15 +20,45 @@ class MyOwnWidget(WidgetComposition):
     def __init__(self, container, **kw):
         super().__init__(container, **kw)
         self.draw_widget()
+        self._insert_tkinter_frame_widget()
+        self._grid_settings()
+        self.insert_widget()
 
     def draw_widget(self) -> None:
+        WidgetComposition.draw_widget(self)
         print(MyOwnWidget.widgetName, 'is draw!')
-        super().draw_widget()
-        super().insert_text()
+
+    def insert_widget(self) -> None:
+        Button(self.tkinterframe, text='Tkinter Button').pack()
+
+
+app = App()
+MyOwnWidget(app).pack()
+app.mainloop()
+
+
+```
+
+```class WidgetShape```
+```py
+from tkmodule import App
+from src.widget import WidgetShape, WidgetSetting
+
+class MyOwnWidget(WidgetShape):
+    widgetName = 'My Own Widget'
+
+    def __init__(self, container, **kw):
+        WidgetShape.__init__(self, container, **kw)
+        self.draw_widget()
+
+    def draw_widget(self) -> None:
+        WidgetShape.draw_widget(self)
+        if self.text:
+            WidgetShape.insert_text(self)
+        print(MyOwnWidget.widgetName, 'is draw!')
 
 
 app = App()
 MyOwnWidget(app, text='tesTk').pack()
 app.mainloop()
-
 ```
