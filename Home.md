@@ -6,7 +6,7 @@
   <img src="https://github.com/LinuxEducation/tesTk/blob/main/images/tesTk_layers_small.png" width='40%'>
 </p>
 
->The tesTk widgets are based on a WidgetShape or WidgetComposition object. The composition consists of multiple layers: Canvas, Shape and a Tkinter Frame object.
+>The tesTk widgets are based on the WidgetShape or WidgetComposition object. The composition consists of multiple layers: Canvas, Shape and the Tkinter Frame object. tesTk allows you to easily create your own widgets. All you have to do is put the widgets in the frame and show them to the world.
 
 ```class WidgetComposition```
 ```py
