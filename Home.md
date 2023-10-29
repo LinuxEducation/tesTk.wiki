@@ -31,6 +31,8 @@ class MyOwnWidget(WidgetComposition):
     def insert_widget(self) -> None:
         Button(self.tkinterframe, text='Tkinter Button').pack()
 
+    '''A place for your code
+    '''
 
 app = App()
 MyOwnWidget(app).pack()
@@ -57,6 +59,8 @@ class MyOwnWidget(WidgetShape):
             WidgetShape.insert_text(self)
         print(MyOwnWidget.widgetName, 'is draw!')
 
+    '''A place for your code
+    '''
 
 app = App()
 MyOwnWidget(app, text='tesTk').pack()
