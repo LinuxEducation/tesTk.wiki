@@ -37,8 +37,6 @@ class MyOwnWidget(WidgetComposition):
 app = App()
 MyOwnWidget(app).pack()
 app.mainloop()
-
-
 ```
 
 ```class WidgetShape```
@@ -64,5 +62,26 @@ class MyOwnWidget(WidgetShape):
 
 app = App()
 MyOwnWidget(app, text='tesTk').pack()
+app.mainloop()
+```
+
+## Custom Widgets
+
+>This is tesWidgetBox. I created it based on the WidgetComposition class. I made it so you can see how easy it is to create your own widgets. You can set the title, maximum width and maximum height of the widget in it, and place all other widgets in it. 
+
+<p align="center">
+  <img src="https://github.com/LinuxEducation/tesTk/blob/main/images/tesWidgetBox.png" width='40%'>
+</p>
+
+```tesWidgetBox class object```
+```py
+from tkmodule import App
+from widgets import tesWidgetBox
+
+app = App()
+box = tesWidgetBox(app, width_max=300, height_max=600, separator=None) ; box.pack()
+tesText(box.tkinterframe, text='default').pack(side='top')
+tesLabel(box.tkinterframe, text='tesTk is Tkinter's modern widgets design').pack(side='left')
+tesButton(box.tkinterframe, icon='./image/tesTk.png').pack(side='right')
 app.mainloop()
 ```
