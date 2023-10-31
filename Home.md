@@ -21,7 +21,6 @@ class MyOwnWidget(WidgetComposition):
         super().__init__(container, **kw)
         self.draw_widget()
         self._insert_tkinter_frame_widget()
-        self._grid_settings()
         self.insert_widget()
 
     def draw_widget(self) -> None:
@@ -66,8 +65,7 @@ app.mainloop()
 ```
 
 ## Custom Widgets
-
->This is tesWidgetBox. I created it based on the WidgetComposition class. I made it so you can see how easy it is to create your own widgets. You can set the title, maximum width and maximum height of the widget in it, and place all other widgets in it. 
+>This is tesWidgetBox. I created it based on the WidgetComposition class. I created it so you can see how easy it is to create your own widgets. You can set the title, maximum width and maximum height of the widget and place all other widgets in it. Very importantly, the size of this widget changes. 
 
 <p align="center">
   <img src="https://github.com/LinuxEducation/tesTk/blob/main/images/tesWidgetBox.png" width='40%'>
@@ -76,7 +74,7 @@ app.mainloop()
 ```tesWidgetBox class object```
 ```py
 from tkmodule import App
-from widgets import tesWidgetBox
+from widgets import tesWidgetBox, tesText, tesLabel, tesButton
 
 app = App()
 box = tesWidgetBox(app, width_max=300, height_max=600, separator=None) ; box.pack()
