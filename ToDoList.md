@@ -7,11 +7,11 @@
 - [ ] More support for Windows.
 
 ### Made
-- [x] <s>Creating the WidgetCreatorTool application.</s>
-- [x] <s>Creating the ColorPaletteTool aplication.</s>
-- [x] <s>Added demo applications</s>.
-- [x] <s>Color database added</s>.
+- [x] ~~Creating the WidgetCreatorTool application.~~
+- [x] ~~Creating the ColorPaletteTool aplication.~~
+- [x] ~~Added demo applications.~~
+- [x] ~~Color database added.~~
 - [ ] Icon database added -> A few selected.
-- [x] <s>Tkinter and tesTk modules have been added: AppInformation, App, AskQuestion, ShowInfo
-</s>.
+- [x] ~~Tkinter and tesTk modules have been added: AppInformation, App, AskQuestion, ShowInfo.~~
+- [x] ~~Implemented text and image positioning: w, e, n, s, center, wn, ws, en, es and added offsets~~
 
