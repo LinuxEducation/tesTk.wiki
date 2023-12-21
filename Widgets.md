@@ -1,6 +1,6 @@
 ## Widgets, UI controls
 > [!NOTE]
->GUI/UI (eng. graphical user interface) is a collection of different widgets. Widgets are the basis of every modern program. On this page you will find detailed information about testTK widgets.
+>GUI/UI (ang. graphical user interface) is a collection of different widgets. Widgets are the basis of every modern program. On this page you will find detailed information about testTK widgets.
 
 ## tesWidgetBox
 >tesWidgetBox is a box, a container for creating custom widgets. It is a good widget for creating application menus.
@@ -21,3 +21,5 @@
 **_widget methods_**
 
 _.**resize_widget_box()**_ | This method allows you to change the size of the widget. The width_max or height_max parameters set its maximum size.
+> [!TIP]
+> This widget can launch functions, methods, or additional settings menus. You can use tesSimpleSettingMenu and extend its capabilities. You can also create your own menu. To do this, use the: _widget_box_setting_ parameter.
