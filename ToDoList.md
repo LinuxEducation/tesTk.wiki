@@ -14,4 +14,6 @@
 - [ ] Icon database added -> A few selected.
 - [x] ~~Tkinter and tesTk modules have been added: AppInformation, App, AskQuestion, ShowInfo.~~
 - [x] ~~Implemented text and image positioning: w, e, n, s, center, wn, ws, en, es and added offsets~~
+- [x] ~~Add simple and easy-to-use application menu~~
+
 
