@@ -71,7 +71,18 @@ app.mainloop()
 
 ## Back-End modules
 ## color_palette
-> documentation, tips, available methods...
+> This module returns all color data.
+
+ **:triangular_flag_on_post: _function parameters_**
+
+| Parameter | Type | Default | Description |
+| ------------- |-|-| ------------- |
+| style  | str | None | expects a style name. |
+| names  | bool | None | expects True or None. |
+
+**:large_blue_circle:  _module functions_**
+
+_**get_colors()**_ | This function returns color style names, available color names or hexadecimal color codes.
 ## setting_data
 > This module is responsible for writing and reading *json files.
 
