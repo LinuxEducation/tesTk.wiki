@@ -28,7 +28,7 @@ def your_function():
             'animation': [0, 'Enabled widget animation']}
 
     menu = tesSimpleSettingMenu(setting_data=data)
-    settings = menu.get_settings('shadow')
+    settings = menu.get_settings()
 
 app = App()
 tesButton(app, command=your_function).pack()
