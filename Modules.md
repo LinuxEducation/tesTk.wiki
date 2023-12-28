@@ -1,6 +1,6 @@
 ## Front-End modules
 > [!NOTE]
->Modules are ready-made, independent components that provide functionality. testTk supports custom modules based on testTk widgets, modules based solely on the Tkinter library or ready-to-use functions. 
+>Modules are ready-made, independent components that provide functionality. tesTk supports custom modules based on tesTk widgets, modules based solely on the Tkinter library or ready-to-use functions. 
 
 ## tesSimpleSettingMenu
  **:triangular_flag_on_post: _module options_**
