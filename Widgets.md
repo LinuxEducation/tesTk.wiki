@@ -22,4 +22,4 @@
 
 _.**resize_widget_box()**_ | This method allows you to change the size of the widget. The width_max or height_max parameters set its maximum size.
 > [!TIP]
-> This widget can launch functions, methods, or additional settings menus. You can use tesSimpleSettingMenu and extend its capabilities. You can also create your own menu. To do this, use the: _widget_box_setting_ parameter.
+> This widget can launch functions, methods or additional settings menus. You can use tesSimpleSettingMenu and extend its capabilities. You can also create your own menu. To do this, use the: _widget_box_setting_ parameter.
