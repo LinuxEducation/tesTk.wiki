@@ -26,11 +26,11 @@ _**read_user_settings()**_ | This function allows you to read settings from a *j
 ```py
 import ...
 
-def your_function() -> None:
-    data = {'shadow':    [True, 'Draw shadow'],
-            'border':    [None, 'Draw border'],
-            'animation': [0, 'Enabled widget animation']}
+data = {'shadow':    [True, 'Draw shadow'],
+        'border':    [None, 'Draw border'],
+        'animation': [0, 'Enabled widget animation']}
 
+def your_function() -> None:
     menu = tesSimpleSettingMenu(setting_data=data)
     settings = menu.get_settings()
 
