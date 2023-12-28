@@ -3,6 +3,8 @@
 >Modules are ready-made, independent components that provide functionality. tesTk supports custom modules based on tesTk widgets, modules based solely on the Tkinter library or ready-to-use functions. 
 
 ## tesSimpleSettingMenu
+> This module is a simple and easy-to-use application menu.
+
  **:triangular_flag_on_post: _module options_**
 
 | Parameter | Type | Default | Description |
