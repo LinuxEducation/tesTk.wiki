@@ -3,7 +3,39 @@
 >Modules are ready-made, independent components that provide functionality. testTk supports custom modules based on testTk widgets, modules based solely on the Tkinter library or ready-to-use functions. 
 
 ## tesSimpleSettingMenu
-> documentation, tips, available methods...
+ **:triangular_flag_on_post: _module options_**
+
+| Parameter | Type | Default | Description |
+| ------------- |-|-| ------------- |
+| title  | str | 'Setting Menu' | title of window settings. |
+| window_x / window_y  | int | 500x300 | standard, basic window size. |
+| setting_data  | dict | tip implemented | expects object type dictionary. |
+| setting_file  | str | 'default_setting_menu.json' | the name of the file in which the settings will be remembered. |
+| setting_save  | bool | True | writing will be enabled/disabled. |
+| command  | func | None |  expects function, method. |
+
+**:large_blue_circle:  _module methods_**
+
+_.**get_settings()**_ | This method allows you to get settings from the module (menu).
+
+```example```
+```py
+import ...
+
+def your_function():
+    data = {'shadow':    [True, 'Draw shadow'],
+            'border':    [None, 'Draw border'],
+            'animation': [0, 'Enabled widget animation']}
+
+    menu = tesSimpleSettingMenu(setting_data=data)
+    settings = menu.get_settings('shadow')
+
+app = App()
+tesButton(app, command=your_function).pack()
+app.mainloop()
+```
+
+
 ## tesAskQuestion
 > documentation, tips, available methods...
 ## tesShowInfo
