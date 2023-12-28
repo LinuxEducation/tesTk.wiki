@@ -20,17 +20,42 @@
 
 _.**get_settings()**_ | This method allows you to get settings from the module (menu).
 
+_**read_user_settings()**_ | This function allows you to read settings from a *json file.
+
 ```example```
 ```py
 import ...
 
-def your_function():
+def your_function() -> None:
     data = {'shadow':    [True, 'Draw shadow'],
             'border':    [None, 'Draw border'],
             'animation': [0, 'Enabled widget animation']}
 
     menu = tesSimpleSettingMenu(setting_data=data)
     settings = menu.get_settings()
+
+app = App()
+tesButton(app, command=your_function).pack()
+app.mainloop()
+```
+```example```
+```py
+import ...
+
+data = {'shadow':    [True, 'Draw shadow'],
+        'border':    [None, 'Draw border'],
+        'animation': [0, 'Enabled widget animation']}
+
+def do_something(settings_file: str) -> None:
+    settings = read_user_settings(settings_file)
+    if 'shadow' in settings:
+        # Execute the program
+        ...
+
+def your_function() -> None:
+    tesSimpleSettingMenu(setting_data=data,
+                         setting_file='your_settings.json',
+                         command=lambda: do_something('your_settings.json'))
 
 app = App()
 tesButton(app, command=your_function).pack()
