@@ -2,6 +2,8 @@
 > [!NOTE]
 >Modules are ready-made, independent components that provide functionality. tesTk supports custom modules based on tesTk widgets, modules based solely on the Tkinter library or ready-to-use functions. 
 
+---
+
 ## tesSimpleSettingMenu
 > This module is a simple and easy-to-use application menu.
 
@@ -61,30 +63,46 @@ app = App()
 tesButton(app, command=your_function).pack()
 app.mainloop()
 ```
+---
 
 ## tesAskQuestion
 > documentation, tips, available methods...
+---
 ## tesShowInfo
 > documentation, tips, available methods...
+---
 ## AppInformation
 > documentation, tips, available methods...
+
+---
 
 ## Back-End modules
 ## color_palette
 > This module returns all color data.
 
+```py
+from func.color_palette import get_colors
+```
+
  **:triangular_flag_on_post: _function parameters_**
 
 | Parameter | Type | Default | Description |
 | ------------- |-|-| ------------- |
-| style  | str | None | expects a style name. |
-| names  | bool | None | expects True or None. |
+| style  | str | None | expects a style name:  Material Color,  Flat Color,  Web Color. |
+| names  | bool | None | expects True/False or None. |
 
 **:large_blue_circle:  _module functions_**
 
 _**get_colors()**_ | This function returns color style names, available color names or hexadecimal color codes.
+
+---
+
 ## setting_data
 > This module is responsible for writing and reading *json files.
+
+```py
+from func.setting_data import write_user_settings, read_user_settings
+```
 
  **:triangular_flag_on_post: _function parameters_**
 
@@ -99,5 +117,8 @@ _**write_user_settings()**_ | This function allows you to save settings to *json
 
 _**read_user_settings()**_ | This function allows you to read settings from a *json file.
 
+---
+
 ## icon_database
 > documentation, tips, available methods...
+---
