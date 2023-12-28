@@ -62,7 +62,6 @@ tesButton(app, command=your_function).pack()
 app.mainloop()
 ```
 
-
 ## tesAskQuestion
 > documentation, tips, available methods...
 ## tesShowInfo
@@ -74,6 +73,20 @@ app.mainloop()
 ## color_palette
 > documentation, tips, available methods...
 ## setting_data
-> documentation, tips, available methods...
+> This module is responsible for writing and reading *json files.
+
+ **:triangular_flag_on_post: _function parameters_**
+
+| Parameter | Type | Default | Description |
+| ------------- |-|-| ------------- |
+| settings_data  | dict | None | expects object type dictionary. |
+| settings_file  | str | None | expects a file name for settings. |
+
+**:large_blue_circle:  _module functions_**
+
+_**write_user_settings()**_ | This function allows you to save settings to *json file.
+
+_**read_user_settings()**_ | This function allows you to read settings from a *json file.
+
 ## icon_database
 > documentation, tips, available methods...
