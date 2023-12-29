@@ -18,6 +18,8 @@
 | widget_box_setting  | func | adds a settings button to the advanced application menu. Expects function, method. |
 | animation | str | If you change the size of the widget, the border color will change. |
 
+<br>
+
 **:large_blue_circle:  _widget methods_**
 
 _.**resize_widget_box()**_ | This method allows you to change the size of the widget. The width_max or height_max parameters set its maximum size.
